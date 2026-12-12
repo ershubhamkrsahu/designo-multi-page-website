@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 ![Banner. It's done! Designo Multi-Page Website. Challenge by Frontend Mentor. Coded by ershubhamkrsahu.](./images/banner.jpg)
 
 # Designo Multi-Page Website
@@ -33,7 +35,7 @@ My users should be able to:
 
 ## Links
 
-- [Live Review](https://officialdesigno.netlify.app/)
+- [Live Review](https://designo-multi-page-website-ershubha.vercel.app/)
 - [Frontend Mentor Solution Page](https://www.frontendmentor.io/solutions/designo-multipage-website-c6gfVhLZLm)
 - [Documentation](./docs/README.md)
 
@@ -275,7 +277,7 @@ At first, I was building the section with CSS Grid, Flexbox, and media queries. 
 
 Before I continue, I want to let you know that as I am telling you my process, I will only show you the necessary code. Also, take a look at the site and resize your browser's window. This way, you can better understand the responsiveness of the site.
 
-See the live site — [Web Design - Designo](https://officialdesigno.netlify.app/web-design.html)
+See the live site — [Web Design - Designo](https://designo-multi-page-website-ershubha.vercel.app/web-design.html)
 
 Going back to my process, I wrote this HTML markup for the cards' container and the card.
 
@@ -515,7 +517,7 @@ After that, if the users on the location page with JavaScript enabled, they get 
 
 ## Author
 
-Frontend Mentor - [@vanzasetia](https://frontendmentor.io/profile/vanzasetia)
+Frontend Mentor - [@ershubhamkrsahu](https://frontendmentor.io/profile/ershubhamkrsahu)
 
 ## Acknowledgements
 
