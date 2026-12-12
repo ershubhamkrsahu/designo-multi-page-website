@@ -8,14 +8,12 @@
     "devserver": "browser-sync start --server  --watch --port=\"8080\" --no-inject-changes",
     "watch:sass": "sass scss/main.scss css/style.css --watch --no-source-map",
     "start": "npm-run-all --parallel devserver watch:sass",
-
     "validate:html": "html-validate ./*.html",
     "prettier": "prettier --write .",
     "semistandard:js": "semistandard --fix js/app.js js/map.js",
     "sort:scss": "postcss ./scss/ --replace --config package.json",
     "lint:scss": "stylelint \"**/*.scss\" --config ./.stylelintrc.json --fix",
     "lint": "npm-run-all validate:html sort:scss lint:scss semistandard:js prettier",
-
     "compile:sass": "sass scss/main.scss css/style.css --no-source-map",
     "build:css": "postcss ./css/style.css -o ./css/style.min.css --use autoprefixer cssnano --no-map",
     "build:appjs": "terser ./js/app.js --output ./js/app.min.js --compress --mangle",
@@ -60,5 +58,10 @@
     "stylelint-config-prettier-scss": "^0.0.1",
     "stylelint-config-standard-scss": "^5.0.0",
     "terser": "^5.15.0"
+  },
+  "author": {
+    "name": "ershubhamkrsahu",
+    "email": "er.shubhamkrsahu@gmail.com",
+    "url": "https://github.com/ershubhamkrsahu"
   }
 }

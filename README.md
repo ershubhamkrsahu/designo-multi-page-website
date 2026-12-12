@@ -1,4 +1,4 @@
-![Banner. It's done! Designo Multi-Page Website. Challenge by Frontend Mentor. Coded by Vanza Setia.](./images/banner.jpg)
+![Banner. It's done! Designo Multi-Page Website. Challenge by Frontend Mentor. Coded by ershubhamkrsahu.](./images/banner.jpg)
 
 # Designo Multi-Page Website
 
